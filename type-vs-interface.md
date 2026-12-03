@@ -1,4 +1,5 @@
 
+
 # What are the core differences between type aliases and interface in TypeScript? When should you choose one over the other?
 
 ## Introduction
