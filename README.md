@@ -20,14 +20,14 @@ All 8 problems are solved in the `solutions.ts` file.
 
 | Problem | Topic |
 
-| Problem 1 | Function with Optional Parameter and Default Value |
-| Problem 2 | Union Type and Type Narrowing |
-| Problem 3 | Readonly Tuple |
-| Problem 4 | Generic Function and Rest Parameters |
-| Problem 5 | Interface and Array Filtering |
-| Problem 6 | Generics and keyof |
-| Problem 7 | Classes, Inheritance, and Access Modifiers |
-| Problem 8 | Promise and Asynchronous Function |
+- | Problem 1 | Function with Optional Parameter and Default Value |
+- | Problem 2 | Union Type and Type Narrowing |
+- | Problem 3 | Readonly Tuple |
+- | Problem 4 | Generic Function and Rest Parameters |
+- | Problem 5 | Interface and Array Filtering |
+- | Problem 6 | Generics and keyof |
+- | Problem 7 | Classes, Inheritance, and Access Modifiers |
+- | Problem 8 | Promise and Asynchronous Function |
 
 ##  Blog Posts
 
